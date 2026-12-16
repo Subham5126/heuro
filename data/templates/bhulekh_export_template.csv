@@ -1,0 +1,2 @@
+state_code,district_code,tehsil_code,village_code,village_name,khata_number,khasra_number,owner_name_original,owner_name_script,area_value,area_unit,source_url,verification_status
+09,138,00732,118661,Mataur,,,REPLACE_WITH_OFFICIAL_OWNER,,REPLACE_WITH_AREA,hectare,https://upbhulekh.gov.in/,BLOCKED

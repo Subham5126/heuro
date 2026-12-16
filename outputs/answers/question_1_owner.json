@@ -1,0 +1,9 @@
+{
+  "question": "Who owns the selected parcel/Khasra according to source data?",
+  "parcel_id": "118661_798",
+  "khasra_no": "798",
+  "owners": [],
+  "source": "https://upbhulekh.gov.in/",
+  "verification_status": "BLOCKED",
+  "notes": "UP Bhulekh Khatauni/Khasra lookup requires interactive CAPTCHA/session navigation. No verified official owner export has been supplied; ownership is therefore reported as BLOCKED rather than fabricated."
+}

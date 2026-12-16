@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heuro"
+version = "0.1.0"
+description = "Heuro Data Normalization & Knowledge Graph Challenge — Land, Geospatial, and Earth-Observation Pipeline"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+    "requests>=2.31.0",
+    "pandas>=2.2.0",
+    "shapely>=2.0.0",
+    "geopandas>=0.14.0",
+    "sqlalchemy>=2.0.0",
+    "psycopg[binary]>=3.1.0",
+    "geoalchemy2>=0.14.0",
+    "networkx>=3.2.0",
+    "rdflib>=7.0.0",
+    "matplotlib>=3.8.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=5.0.0",
+]
+
+[project.scripts]
+heuro = "heuro.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = [
+    "live_api: tests that hit live public APIs (NASA POWER, OSM, UP Bhulekh/GeoDashboard)",
+    "postgres: tests that require a running PostgreSQL + PostGIS instance",
+]

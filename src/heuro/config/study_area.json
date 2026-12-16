@@ -1,0 +1,37 @@
+{
+  "state": {
+    "name": "Uttar Pradesh",
+    "code": "09"
+  },
+  "district": {
+    "name": "Meerut",
+    "code": "138"
+  },
+  "tehsil": {
+    "name": "Sardhana",
+    "code": "00732"
+  },
+  "village": {
+    "name": "Mataur",
+    "devanagari": "मटौर",
+    "code": "118661",
+    "latitude": 29.137756,
+    "longitude": 77.716220,
+    "recorded_area_hectares": 489.94
+  },
+  "khasra_candidates": ["798", "800", "1361"],
+  "default_target_khasra": "798",
+  "climate_baseline": {
+    "start_date": "20261001",
+    "end_date": "20261031",
+    "parameters": ["T2M", "PRECTOTCORR", "ALLSKY_SFC_SW_DWN"],
+    "community": "AG"
+  },
+  "osm_search_radius_meters": 5000,
+  "infrastructure_hints": [
+    "NH-58 / NH-334",
+    "Daurala Railway Station (DRLA)",
+    "Mataur Canal / Daurala Distributary",
+    "Daurala Town"
+  ]
+}

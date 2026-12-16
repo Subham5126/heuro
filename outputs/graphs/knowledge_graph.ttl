@@ -1,0 +1,151 @@
+@prefix hdata: <http://heuro.org/data/> .
+@prefix heuro: <http://heuro.org/ontology/land#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+hdata:Parcel_118661_798 a heuro:Parcel ;
+    rdfs:label "Parcel 798" ;
+    heuro:has_climate_observation hdata:ClimateObservation_CLIM_118661_798_20261001,
+        hdata:ClimateObservation_CLIM_118661_798_20261002,
+        hdata:ClimateObservation_CLIM_118661_798_20261003,
+        hdata:ClimateObservation_CLIM_118661_798_20261004,
+        hdata:ClimateObservation_CLIM_118661_798_20261005,
+        hdata:ClimateObservation_CLIM_118661_798_20261006,
+        hdata:ClimateObservation_CLIM_118661_798_20261007,
+        hdata:ClimateObservation_CLIM_118661_798_20261008,
+        hdata:ClimateObservation_CLIM_118661_798_20261009,
+        hdata:ClimateObservation_CLIM_118661_798_20261010 ;
+    heuro:has_khasra hdata:Khasra_798 ;
+    heuro:located_in hdata:Village_118661 ;
+    heuro:near hdata:Infrastructure_OSM_node_6125521634,
+        hdata:Infrastructure_OSM_node_6173634807,
+        hdata:Infrastructure_OSM_node_6173634809,
+        hdata:Infrastructure_OSM_way_105776149,
+        hdata:Infrastructure_OSM_way_105776156,
+        hdata:Infrastructure_OSM_way_105776158,
+        hdata:Infrastructure_OSM_way_1285848877,
+        hdata:Infrastructure_OSM_way_1285848878,
+        hdata:Infrastructure_OSM_way_1285848879,
+        hdata:Infrastructure_OSM_way_1285849749,
+        hdata:Infrastructure_OSM_way_1337329009,
+        hdata:Infrastructure_OSM_way_1470016076,
+        hdata:Infrastructure_OSM_way_1470016088,
+        hdata:Infrastructure_OSM_way_1470016089,
+        hdata:Infrastructure_OSM_way_1470016090,
+        hdata:Infrastructure_OSM_way_1470016093,
+        hdata:Infrastructure_OSM_way_1470016094,
+        hdata:Infrastructure_OSM_way_1470016095,
+        hdata:Infrastructure_OSM_way_166502317,
+        hdata:Infrastructure_OSM_way_713009263 ;
+    heuro:observed_in hdata:SatelliteObservation_EO_118661_798_20261001_20261031 .
+
+hdata:ClimateObservation_CLIM_118661_798_20261001 a heuro:ClimateObservation ;
+    rdfs:label "2026-10-01" .
+
+hdata:ClimateObservation_CLIM_118661_798_20261002 a heuro:ClimateObservation ;
+    rdfs:label "2026-10-02" .
+
+hdata:ClimateObservation_CLIM_118661_798_20261003 a heuro:ClimateObservation ;
+    rdfs:label "2026-10-03" .
+
+hdata:ClimateObservation_CLIM_118661_798_20261004 a heuro:ClimateObservation ;
+    rdfs:label "2026-10-04" .
+
+hdata:ClimateObservation_CLIM_118661_798_20261005 a heuro:ClimateObservation ;
+    rdfs:label "2026-10-05" .
+
+hdata:ClimateObservation_CLIM_118661_798_20261006 a heuro:ClimateObservation ;
+    rdfs:label "2026-10-06" .
+
+hdata:ClimateObservation_CLIM_118661_798_20261007 a heuro:ClimateObservation ;
+    rdfs:label "2026-10-07" .
+
+hdata:ClimateObservation_CLIM_118661_798_20261008 a heuro:ClimateObservation ;
+    rdfs:label "2026-10-08" .
+
+hdata:ClimateObservation_CLIM_118661_798_20261009 a heuro:ClimateObservation ;
+    rdfs:label "2026-10-09" .
+
+hdata:ClimateObservation_CLIM_118661_798_20261010 a heuro:ClimateObservation ;
+    rdfs:label "2026-10-10" .
+
+hdata:District_138 a heuro:District ;
+    rdfs:label "Meerut" ;
+    heuro:located_in hdata:State_09 .
+
+hdata:Infrastructure_OSM_node_6125521634 a heuro:RailwayStation ;
+    rdfs:label "Daurala" .
+
+hdata:Infrastructure_OSM_node_6173634807 a heuro:Settlement ;
+    rdfs:label "Unnamed asset (node/6173634807)" .
+
+hdata:Infrastructure_OSM_node_6173634809 a heuro:Settlement ;
+    rdfs:label "Walidpur" .
+
+hdata:Infrastructure_OSM_way_105776149 a heuro:Road ;
+    rdfs:label "NH-334" .
+
+hdata:Infrastructure_OSM_way_105776156 a heuro:Road ;
+    rdfs:label "Unnamed tertiary (way/105776156)" .
+
+hdata:Infrastructure_OSM_way_105776158 a heuro:Road ;
+    rdfs:label "Unnamed tertiary (way/105776158)" .
+
+hdata:Infrastructure_OSM_way_1285848877 a heuro:Road ;
+    rdfs:label "Unnamed trunk_link (way/1285848877)" .
+
+hdata:Infrastructure_OSM_way_1285848878 a heuro:Road ;
+    rdfs:label "Unnamed trunk_link (way/1285848878)" .
+
+hdata:Infrastructure_OSM_way_1285848879 a heuro:Road ;
+    rdfs:label "Unnamed trunk_link (way/1285848879)" .
+
+hdata:Infrastructure_OSM_way_1285849749 a heuro:Road ;
+    rdfs:label "Unnamed trunk_link (way/1285849749)" .
+
+hdata:Infrastructure_OSM_way_1337329009 a heuro:Road ;
+    rdfs:label "MDR101W" .
+
+hdata:Infrastructure_OSM_way_1470016076 a heuro:RailwayLine ;
+    rdfs:label "Eastern Dedicated Freight Corridor" .
+
+hdata:Infrastructure_OSM_way_1470016088 a heuro:WaterBody ;
+    rdfs:label "Unnamed drain (way/1470016088)" .
+
+hdata:Infrastructure_OSM_way_1470016089 a heuro:WaterBody ;
+    rdfs:label "Unnamed drain (way/1470016089)" .
+
+hdata:Infrastructure_OSM_way_1470016090 a heuro:WaterBody ;
+    rdfs:label "Unnamed drain (way/1470016090)" .
+
+hdata:Infrastructure_OSM_way_1470016093 a heuro:WaterBody ;
+    rdfs:label "Unnamed drain (way/1470016093)" .
+
+hdata:Infrastructure_OSM_way_1470016094 a heuro:WaterBody ;
+    rdfs:label "Unnamed drain (way/1470016094)" .
+
+hdata:Infrastructure_OSM_way_1470016095 a heuro:WaterBody ;
+    rdfs:label "Unnamed drain (way/1470016095)" .
+
+hdata:Infrastructure_OSM_way_166502317 a heuro:RailwayLine ;
+    rdfs:label "Unnamed rail (way/166502317)" .
+
+hdata:Infrastructure_OSM_way_713009263 a heuro:Road ;
+    rdfs:label "Unnamed trunk_link (way/713009263)" .
+
+hdata:Khasra_798 a heuro:Khasra ;
+    rdfs:label "Khasra 798" .
+
+hdata:SatelliteObservation_EO_118661_798_20261001_20261031 a heuro:SatelliteObservation ;
+    rdfs:label "EO (BLOCKED)" .
+
+hdata:State_09 a heuro:State ;
+    rdfs:label "Uttar Pradesh" .
+
+hdata:Tehsil_00732 a heuro:Tehsil ;
+    rdfs:label "Sardhana" ;
+    heuro:located_in hdata:District_138 .
+
+hdata:Village_118661 a heuro:Village ;
+    rdfs:label "Mataur" ;
+    heuro:located_in hdata:Tehsil_00732 .
+

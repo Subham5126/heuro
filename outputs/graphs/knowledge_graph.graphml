@@ -1,0 +1,489 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d19" for="edge" attr.name="distance_method" attr.type="string" />
+  <key id="d18" for="edge" attr.name="distance_meters" attr.type="double" />
+  <key id="d17" for="edge" attr.name="source" attr.type="string" />
+  <key id="d16" for="edge" attr.name="relationship_type" attr.type="string" />
+  <key id="d15" for="node" attr.name="gibs_tile_reference_url" attr.type="string" />
+  <key id="d14" for="node" attr.name="solar_kwh_m2" attr.type="double" />
+  <key id="d13" for="node" attr.name="precip_mm" attr.type="double" />
+  <key id="d12" for="node" attr.name="temp_c" attr.type="double" />
+  <key id="d11" for="node" attr.name="distance_meters" attr.type="double" />
+  <key id="d10" for="node" attr.name="alt_name" attr.type="string" />
+  <key id="d9" for="node" attr.name="category" attr.type="string" />
+  <key id="d8" for="node" attr.name="khasra_no" attr.type="string" />
+  <key id="d7" for="node" attr.name="geometry_source_type" attr.type="string" />
+  <key id="d6" for="node" attr.name="verification_status" attr.type="string" />
+  <key id="d5" for="node" attr.name="area_hectares" attr.type="string" />
+  <key id="d4" for="node" attr.name="parcel_id" attr.type="string" />
+  <key id="d3" for="node" attr.name="devanagari" attr.type="string" />
+  <key id="d2" for="node" attr.name="code" attr.type="string" />
+  <key id="d1" for="node" attr.name="label" attr.type="string" />
+  <key id="d0" for="node" attr.name="node_type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="State:09">
+      <data key="d0">State</data>
+      <data key="d1">Uttar Pradesh</data>
+      <data key="d2">09</data>
+    </node>
+    <node id="District:138">
+      <data key="d0">District</data>
+      <data key="d1">Meerut</data>
+      <data key="d2">138</data>
+    </node>
+    <node id="Tehsil:00732">
+      <data key="d0">Tehsil</data>
+      <data key="d1">Sardhana</data>
+      <data key="d2">00732</data>
+    </node>
+    <node id="Village:118661">
+      <data key="d0">Village</data>
+      <data key="d1">Mataur</data>
+      <data key="d3">मटौर</data>
+      <data key="d2">118661</data>
+    </node>
+    <node id="Parcel:118661_798">
+      <data key="d0">Parcel</data>
+      <data key="d1">Parcel 798</data>
+      <data key="d4">118661_798</data>
+      <data key="d5" />
+      <data key="d6">BLOCKED</data>
+      <data key="d7">APPROXIMATE_VILLAGE_CENTROID</data>
+    </node>
+    <node id="Khasra:798">
+      <data key="d0">Khasra</data>
+      <data key="d1">Khasra 798</data>
+      <data key="d8">798</data>
+    </node>
+    <node id="Infrastructure:OSM_way_713009263">
+      <data key="d0">Road</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed trunk_link (way/713009263)</data>
+      <data key="d10" />
+      <data key="d11">549.84</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_1470016076">
+      <data key="d0">RailwayLine</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Eastern Dedicated Freight Corridor</data>
+      <data key="d10">Eastern DFC</data>
+      <data key="d11">903.33</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_node_6173634809">
+      <data key="d0">Settlement</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Walidpur</data>
+      <data key="d10" />
+      <data key="d11">1013.85</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_1470016090">
+      <data key="d0">WaterBody</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed drain (way/1470016090)</data>
+      <data key="d10" />
+      <data key="d11">1236.94</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_1470016088">
+      <data key="d0">WaterBody</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed drain (way/1470016088)</data>
+      <data key="d10" />
+      <data key="d11">1246.85</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_1470016089">
+      <data key="d0">WaterBody</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed drain (way/1470016089)</data>
+      <data key="d10" />
+      <data key="d11">1257.62</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_1285848879">
+      <data key="d0">Road</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed trunk_link (way/1285848879)</data>
+      <data key="d10" />
+      <data key="d11">1284.53</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_1285849749">
+      <data key="d0">Road</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed trunk_link (way/1285849749)</data>
+      <data key="d10" />
+      <data key="d11">1291.97</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_1285848877">
+      <data key="d0">Road</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed trunk_link (way/1285848877)</data>
+      <data key="d10" />
+      <data key="d11">1386.56</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_166502317">
+      <data key="d0">RailwayLine</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed rail (way/166502317)</data>
+      <data key="d10" />
+      <data key="d11">1463.6</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_1285848878">
+      <data key="d0">Road</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed trunk_link (way/1285848878)</data>
+      <data key="d10" />
+      <data key="d11">1534.52</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_105776158">
+      <data key="d0">Road</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed tertiary (way/105776158)</data>
+      <data key="d10" />
+      <data key="d11">1601.03</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_1470016095">
+      <data key="d0">WaterBody</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed drain (way/1470016095)</data>
+      <data key="d10" />
+      <data key="d11">1657.38</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_1470016093">
+      <data key="d0">WaterBody</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed drain (way/1470016093)</data>
+      <data key="d10" />
+      <data key="d11">1662.28</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_1470016094">
+      <data key="d0">WaterBody</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed drain (way/1470016094)</data>
+      <data key="d10" />
+      <data key="d11">1667.75</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_node_6125521634">
+      <data key="d0">RailwayStation</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Daurala</data>
+      <data key="d10" />
+      <data key="d11">1747.36</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_105776156">
+      <data key="d0">Road</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed tertiary (way/105776156)</data>
+      <data key="d10" />
+      <data key="d11">1752.46</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_105776149">
+      <data key="d0">Road</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">NH-334</data>
+      <data key="d10">NH-58</data>
+      <data key="d11">1890.53</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_way_1337329009">
+      <data key="d0">Road</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">MDR101W</data>
+      <data key="d10" />
+      <data key="d11">2040.12</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="Infrastructure:OSM_node_6173634807">
+      <data key="d0">Settlement</data>
+      <data key="d9">Infrastructure</data>
+      <data key="d1">Unnamed asset (node/6173634807)</data>
+      <data key="d10" />
+      <data key="d11">2061.09</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="ClimateObservation:CLIM_118661_798_20261001">
+      <data key="d0">ClimateObservation</data>
+      <data key="d1">2026-10-01</data>
+      <data key="d12">25.38</data>
+      <data key="d13">0.0</data>
+      <data key="d14">19.67</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="ClimateObservation:CLIM_118661_798_20261002">
+      <data key="d0">ClimateObservation</data>
+      <data key="d1">2026-10-02</data>
+      <data key="d12">25.49</data>
+      <data key="d13">0.0</data>
+      <data key="d14">19.52</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="ClimateObservation:CLIM_118661_798_20261003">
+      <data key="d0">ClimateObservation</data>
+      <data key="d1">2026-10-03</data>
+      <data key="d12">25.79</data>
+      <data key="d13">0.0</data>
+      <data key="d14">19.25</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="ClimateObservation:CLIM_118661_798_20261004">
+      <data key="d0">ClimateObservation</data>
+      <data key="d1">2026-10-04</data>
+      <data key="d12">25.5</data>
+      <data key="d13">0.0</data>
+      <data key="d14">19.04</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="ClimateObservation:CLIM_118661_798_20261005">
+      <data key="d0">ClimateObservation</data>
+      <data key="d1">2026-10-05</data>
+      <data key="d12">25.65</data>
+      <data key="d13">0.04</data>
+      <data key="d14">18.61</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="ClimateObservation:CLIM_118661_798_20261006">
+      <data key="d0">ClimateObservation</data>
+      <data key="d1">2026-10-06</data>
+      <data key="d12">25.6</data>
+      <data key="d13">0.19</data>
+      <data key="d14">18.08</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="ClimateObservation:CLIM_118661_798_20261007">
+      <data key="d0">ClimateObservation</data>
+      <data key="d1">2026-10-07</data>
+      <data key="d12">24.9</data>
+      <data key="d13">0.46</data>
+      <data key="d14">17.94</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="ClimateObservation:CLIM_118661_798_20261008">
+      <data key="d0">ClimateObservation</data>
+      <data key="d1">2026-10-08</data>
+      <data key="d12">24.55</data>
+      <data key="d13">0.0</data>
+      <data key="d14">17.72</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="ClimateObservation:CLIM_118661_798_20261009">
+      <data key="d0">ClimateObservation</data>
+      <data key="d1">2026-10-09</data>
+      <data key="d12">24.72</data>
+      <data key="d13">1.62</data>
+      <data key="d14">15.32</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="ClimateObservation:CLIM_118661_798_20261010">
+      <data key="d0">ClimateObservation</data>
+      <data key="d1">2026-10-10</data>
+      <data key="d12">23.5</data>
+      <data key="d13">0.04</data>
+      <data key="d14">16.52</data>
+      <data key="d6">VERIFIED</data>
+    </node>
+    <node id="SatelliteObservation:EO_118661_798_20261001_20261031">
+      <data key="d0">SatelliteObservation</data>
+      <data key="d1">EO (BLOCKED)</data>
+      <data key="d6">BLOCKED</data>
+      <data key="d15">https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/MODIS_Terra_CorrectedReflectance_TrueColor/default/2026-10-15/250m/6/24/55.jpg</data>
+    </node>
+    <edge source="District:138" target="State:09" id="0">
+      <data key="d16">located_in</data>
+      <data key="d17">administrative_hierarchy</data>
+    </edge>
+    <edge source="Tehsil:00732" target="District:138" id="0">
+      <data key="d16">located_in</data>
+      <data key="d17">administrative_hierarchy</data>
+    </edge>
+    <edge source="Village:118661" target="Tehsil:00732" id="0">
+      <data key="d16">located_in</data>
+      <data key="d17">administrative_hierarchy</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Village:118661" id="0">
+      <data key="d16">located_in</data>
+      <data key="d17">administrative_hierarchy</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Khasra:798" id="0">
+      <data key="d16">has_khasra</data>
+      <data key="d17">up_bhulekh</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_713009263" id="0">
+      <data key="d16">near</data>
+      <data key="d18">549.84</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_1470016076" id="0">
+      <data key="d16">near</data>
+      <data key="d18">903.33</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_node_6173634809" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1013.85</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_1470016090" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1236.94</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_1470016088" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1246.85</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_1470016089" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1257.62</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_1285848879" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1284.53</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_1285849749" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1291.97</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_1285848877" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1386.56</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_166502317" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1463.6</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_1285848878" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1534.52</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_105776158" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1601.03</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_1470016095" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1657.38</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_1470016093" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1662.28</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_1470016094" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1667.75</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_node_6125521634" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1747.36</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_105776156" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1752.46</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_105776149" id="0">
+      <data key="d16">near</data>
+      <data key="d18">1890.53</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_way_1337329009" id="0">
+      <data key="d16">near</data>
+      <data key="d18">2040.12</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="Infrastructure:OSM_node_6173634807" id="0">
+      <data key="d16">near</data>
+      <data key="d18">2061.09</data>
+      <data key="d19">Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)</data>
+      <data key="d17">osm_overpass</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="ClimateObservation:CLIM_118661_798_20261001" id="0">
+      <data key="d16">has_climate_observation</data>
+      <data key="d17">nasa_power</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="ClimateObservation:CLIM_118661_798_20261002" id="0">
+      <data key="d16">has_climate_observation</data>
+      <data key="d17">nasa_power</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="ClimateObservation:CLIM_118661_798_20261003" id="0">
+      <data key="d16">has_climate_observation</data>
+      <data key="d17">nasa_power</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="ClimateObservation:CLIM_118661_798_20261004" id="0">
+      <data key="d16">has_climate_observation</data>
+      <data key="d17">nasa_power</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="ClimateObservation:CLIM_118661_798_20261005" id="0">
+      <data key="d16">has_climate_observation</data>
+      <data key="d17">nasa_power</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="ClimateObservation:CLIM_118661_798_20261006" id="0">
+      <data key="d16">has_climate_observation</data>
+      <data key="d17">nasa_power</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="ClimateObservation:CLIM_118661_798_20261007" id="0">
+      <data key="d16">has_climate_observation</data>
+      <data key="d17">nasa_power</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="ClimateObservation:CLIM_118661_798_20261008" id="0">
+      <data key="d16">has_climate_observation</data>
+      <data key="d17">nasa_power</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="ClimateObservation:CLIM_118661_798_20261009" id="0">
+      <data key="d16">has_climate_observation</data>
+      <data key="d17">nasa_power</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="ClimateObservation:CLIM_118661_798_20261010" id="0">
+      <data key="d16">has_climate_observation</data>
+      <data key="d17">nasa_power</data>
+    </edge>
+    <edge source="Parcel:118661_798" target="SatelliteObservation:EO_118661_798_20261001_20261031" id="0">
+      <data key="d16">observed_in</data>
+      <data key="d17">nasa_appeears_gibs</data>
+    </edge>
+  </graph>
+</graphml>

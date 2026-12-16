@@ -1,0 +1,25 @@
+{
+  "question": "Which village, tehsil, and district does it belong to?",
+  "parcel_id": "118661_798",
+  "khasra_no": "798",
+  "village": {
+    "name_canonical": "Mataur",
+    "name_original": "Mataur",
+    "name_devanagari": "मटौर",
+    "official_code": "118661"
+  },
+  "tehsil": {
+    "name": "Sardhana",
+    "official_code": "00732"
+  },
+  "district": {
+    "name": "Meerut",
+    "official_code": "138"
+  },
+  "state": {
+    "name": "Uttar Pradesh",
+    "official_code": "09"
+  },
+  "source": "https://upbhulekh.gov.in/GeoDashboard/public_report?distCode=138&tehsilCode=00732",
+  "verification_status": "VERIFIED"
+}

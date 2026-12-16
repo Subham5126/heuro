@@ -1,0 +1,148 @@
+{
+  "ontology_iri": "http://heuro.org/ontology/land",
+  "version": "1.0.0",
+  "classes": [
+    {
+      "name": "State",
+      "description": "Top-level Indian administrative state (e.g., Uttar Pradesh, code 09)."
+    },
+    {
+      "name": "District",
+      "description": "Administrative district within a State (e.g., Meerut, code 138)."
+    },
+    {
+      "name": "Tehsil",
+      "description": "Sub-district revenue unit within a District (e.g., Sardhana, code 00732)."
+    },
+    {
+      "name": "Village",
+      "description": "Revenue village within a Tehsil (e.g., Mataur / \u092e\u091f\u094c\u0930, code 118661)."
+    },
+    {
+      "name": "Parcel",
+      "description": "Cadastral land parcel within a Village."
+    },
+    {
+      "name": "Khasra",
+      "description": "Official Khasra survey plot identifier associated with a Parcel."
+    },
+    {
+      "name": "Owner",
+      "description": "Recorded landholder associated with a Parcel via Khatauni."
+    },
+    {
+      "name": "Infrastructure",
+      "description": "Mapped physical infrastructure asset near a Parcel."
+    },
+    {
+      "name": "Road",
+      "subClassOf": "Infrastructure",
+      "description": "Highway or road segment (e.g., NH-334 / NH-58)."
+    },
+    {
+      "name": "RailwayStation",
+      "subClassOf": "Infrastructure",
+      "description": "Railway station or halt (e.g., Daurala DRLA)."
+    },
+    {
+      "name": "WaterBody",
+      "subClassOf": "Infrastructure",
+      "description": "Canal, distributary, river, or drain."
+    },
+    {
+      "name": "ClimateObservation",
+      "description": "Daily agroclimatological measurement from NASA POWER."
+    },
+    {
+      "name": "SatelliteObservation",
+      "description": "Earth observation metadata/metrics from NASA AppEEARS or GIBS."
+    },
+    {
+      "name": "DataSource",
+      "description": "Authoritative upstream system providing source records."
+    }
+  ],
+  "object_properties": [
+    {
+      "name": "owned_by",
+      "domain": "Parcel",
+      "range": "Owner"
+    },
+    {
+      "name": "has_khasra",
+      "domain": "Parcel",
+      "range": "Khasra"
+    },
+    {
+      "name": "located_in",
+      "domain": "Parcel|Village|Tehsil|District",
+      "range": "Village|Tehsil|District|State"
+    },
+    {
+      "name": "near",
+      "domain": "Parcel",
+      "range": "Infrastructure"
+    },
+    {
+      "name": "has_climate_observation",
+      "domain": "Parcel",
+      "range": "ClimateObservation"
+    },
+    {
+      "name": "observed_in",
+      "domain": "Parcel",
+      "range": "SatelliteObservation"
+    },
+    {
+      "name": "sourced_from",
+      "domain": "Parcel|Owner|Infrastructure|ClimateObservation|SatelliteObservation",
+      "range": "DataSource"
+    }
+  ],
+  "data_properties": [
+    {
+      "name": "parcel_id",
+      "datatype": "xsd:string"
+    },
+    {
+      "name": "khasra_no",
+      "datatype": "xsd:string"
+    },
+    {
+      "name": "area_hectares",
+      "datatype": "xsd:decimal"
+    },
+    {
+      "name": "latitude",
+      "datatype": "xsd:decimal"
+    },
+    {
+      "name": "longitude",
+      "datatype": "xsd:decimal"
+    },
+    {
+      "name": "owner_name",
+      "datatype": "xsd:string"
+    },
+    {
+      "name": "observation_date",
+      "datatype": "xsd:date"
+    },
+    {
+      "name": "temperature",
+      "datatype": "xsd:decimal"
+    },
+    {
+      "name": "precipitation",
+      "datatype": "xsd:decimal"
+    },
+    {
+      "name": "solar_irradiance",
+      "datatype": "xsd:decimal"
+    },
+    {
+      "name": "source_url",
+      "datatype": "xsd:anyURI"
+    }
+  ]
+}

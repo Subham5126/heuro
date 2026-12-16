@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-14T18:08:40.857046+00:00",
+  "total_raw_records_acquired": 153,
+  "total_normalized_records": 122,
+  "rejected_records": 0,
+  "duplicate_records_detected": 33,
+  "missing_sentinels_converted_to_null": 0,
+  "provenance_links_created": 31,
+  "verification_status_breakdown": {
+    "VERIFIED": 2,
+    "BLOCKED": 3,
+    "ESTIMATED": 1,
+    "DERIVED": 25
+  },
+  "source_acquisition_statuses": {
+    "nasa_power": "SUCCESS",
+    "osm_overpass": "SUCCESS",
+    "up_geodashboard": "SUCCESS",
+    "up_bhulekh": "BLOCKED",
+    "up_bhunaksha": "BLOCKED",
+    "nasa_appeears_gibs": "PARTIAL"
+  },
+  "api_or_portal_limitations": [
+    "up_bhulekh: BLOCKED",
+    "up_bhunaksha: BLOCKED"
+  ],
+  "database_loading_status": "SQLite fallback (heuro_fallback.db); PostgreSQL unavailable: No module named 'psycopg'"
+}

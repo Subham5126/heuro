@@ -1,0 +1,14 @@
+{
+  "question": "What is its recorded area and normalized unit?",
+  "parcel_id": "118661_798",
+  "khasra_no": "798",
+  "original_area": null,
+  "original_unit": null,
+  "area_hectares": null,
+  "area_sqm": null,
+  "conversion_method": "NONE (area unavailable)",
+  "source": "https://upbhulekh.gov.in/",
+  "verification_status": "BLOCKED",
+  "village_total_area_hectares_reference": 489.94,
+  "notes": "UP Bhulekh Khatauni/Khasra lookup requires interactive CAPTCHA/session; official area and ownership are BLOCKED until official export is supplied."
+}

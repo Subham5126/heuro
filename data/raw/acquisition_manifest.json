@@ -1,0 +1,97 @@
+{
+  "manifest_version": "1.0",
+  "updated_at": "2026-12-14T18:07:53.702072+00:00",
+  "entries": [
+    {
+      "source_name": "nasa_power",
+      "source_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,PRECTOTCORR,ALLSKY_SFC_SW_DWN&community=AG&longitude=77.7162&latitude=29.1378&start=20261001&end=20261031&format=JSON",
+      "status": "SUCCESS",
+      "timestamp": "2026-12-14T18:05:53.618923+00:00",
+      "filename": "C:\\Users\\subha\\.gemini\\antigravity\\scratch\\HeuroChallenge\\data\\raw\\nasa_power\\nasa_power_20261001_20261031.json",
+      "sha256": "e9a58959f5548f7d21a8cb261453931aae3e9982c73ce6fa9821885e6a20dace",
+      "bytes_written": 2212,
+      "http_status": 200,
+      "record_count": 31,
+      "notes": "Downloaded and validated JSON.",
+      "extraction_run_id": "bf41b304-066a-4679-bb0f-b35ca3127893"
+    },
+    {
+      "source_name": "osm_overpass",
+      "source_url": "https://overpass-api.de/api/interpreter",
+      "status": "FAILED",
+      "timestamp": "2026-12-14T18:05:57.853088+00:00",
+      "filename": null,
+      "sha256": null,
+      "bytes_written": 0,
+      "http_status": null,
+      "record_count": null,
+      "notes": "https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0)",
+      "extraction_run_id": "2457228d-1848-4a35-861c-55be5266e9a0"
+    },
+    {
+      "source_name": "up_geodashboard",
+      "source_url": "https://upbhulekh.gov.in/GeoDashboard/public_report?distCode=138&tehsilCode=00732",
+      "status": "SUCCESS",
+      "timestamp": "2026-12-14T18:05:59.416713+00:00",
+      "filename": "C:\\Users\\subha\\.gemini\\antigravity\\scratch\\HeuroChallenge\\data\\raw\\geodashboard\\public_report_138_00732.html",
+      "sha256": "fd47b60d907dc8a333ac5af5193a1828dc5e5cbd19c82fb3637e482fefebe512",
+      "bytes_written": 145629,
+      "http_status": 200,
+      "record_count": null,
+      "notes": "Saved GeoDashboard response (text/html;charset=UTF-8).",
+      "extraction_run_id": "a4a14b15-8a72-4ec1-952d-a61dc0c9a9ee"
+    },
+    {
+      "source_name": "up_bhulekh",
+      "source_url": "https://upbhulekh.gov.in/",
+      "status": "BLOCKED",
+      "timestamp": "2026-12-14T18:06:00.105392+00:00",
+      "filename": "C:\\Users\\subha\\.gemini\\antigravity\\scratch\\HeuroChallenge\\data\\raw\\bhulekh\\bhulekh_landing.html",
+      "sha256": "090432e086364960217ef8e294920ef6953dacf1848a81ed4357795cddb977b7",
+      "bytes_written": 5642,
+      "http_status": 200,
+      "record_count": null,
+      "notes": "Portal landing page retrieved; no direct unauthenticated Khasra JSON API exposed.",
+      "extraction_run_id": "5d3562d6-87b0-4360-a2c1-96f5d844ab41"
+    },
+    {
+      "source_name": "up_bhunaksha",
+      "source_url": "https://upbhunaksha.gov.in/",
+      "status": "BLOCKED",
+      "timestamp": "2026-12-14T18:06:00.919045+00:00",
+      "filename": "C:\\Users\\subha\\.gemini\\antigravity\\scratch\\HeuroChallenge\\data\\raw\\bhunaksha\\bhunaksha_landing.html",
+      "sha256": "443b5c938c37e5b8ddaa10cd9a8d84df9e2e015da9030bb37b89600e6d178b55",
+      "bytes_written": 61851,
+      "http_status": 200,
+      "record_count": null,
+      "notes": "Portal landing page retrieved, but cadastral parcel polygon export requires interactive map/session selection (138 -> 00732 -> 118661). Supply official GeoJSON in data/raw/bhunaksha/bhunaksha_official_export.geojson using data/templates/bhunaksha_parcel_template.geojson.",
+      "extraction_run_id": "4f40efb9-ae53-4332-becf-4f788c883c55"
+    },
+    {
+      "source_name": "nasa_appeears_gibs",
+      "source_url": "https://appeears.earthdatacloud.nasa.gov/api/product",
+      "status": "PARTIAL",
+      "timestamp": "2026-12-14T18:06:02.320401+00:00",
+      "filename": "C:\\Users\\subha\\.gemini\\antigravity\\scratch\\HeuroChallenge\\data\\raw\\nasa_appeears\\appeears_products_and_gibs_ref.json",
+      "sha256": "19b7a135d960619c8c471af1adfbd722dca11bb82f8a935b1bb0d3ac10d24f43",
+      "bytes_written": 2363,
+      "http_status": 200,
+      "record_count": 7,
+      "notes": "Retrieved 193 AppEEARS products (7 relevant). NASA_EARTHDATA_TOKEN not configured; authenticated AppEEARS point/area extraction for parcel-level NDVI/land-cover/elevation was not executed. GIBS imagery reference recorded (not a validated NDVI dataset).",
+      "extraction_run_id": "65f8855b-44e9-4756-a297-d5bad7500720"
+    },
+    {
+      "source_name": "osm_overpass",
+      "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "status": "SUCCESS",
+      "timestamp": "2026-12-14T18:07:53.701756+00:00",
+      "filename": "C:\\Users\\subha\\.gemini\\antigravity\\scratch\\HeuroChallenge\\data\\raw\\osm\\osm_overpass_5000m.json",
+      "sha256": "3d3ae9001a668498d42f34a73fb0d15adc3ff9cfe0da20b066053111d96e80ee",
+      "bytes_written": 29485,
+      "http_status": 200,
+      "record_count": 122,
+      "notes": "Downloaded 122 OSM elements from https://maps.mail.ru/osm/tools/overpass/api/interpreter.",
+      "extraction_run_id": "1a6f9b75-940d-4b02-a30d-2f65328d40ca"
+    }
+  ]
+}

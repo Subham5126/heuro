@@ -1,0 +1,120 @@
+@prefix heuro: <http://heuro.org/ontology/land#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+heuro: a owl:Ontology ;
+    rdfs:label "Heuro Land & Geospatial Knowledge Graph Ontology" .
+
+heuro:ClimateObservation a owl:Class ;
+    rdfs:label "ClimateObservation" ;
+    rdfs:comment "Daily agroclimatological measurement from NASA POWER." .
+
+heuro:DataSource a owl:Class ;
+    rdfs:label "DataSource" ;
+    rdfs:comment "Authoritative upstream system providing source records." .
+
+heuro:District a owl:Class ;
+    rdfs:label "District" ;
+    rdfs:comment "Administrative district within a State (e.g., Meerut, code 138)." .
+
+heuro:Khasra a owl:Class ;
+    rdfs:label "Khasra" ;
+    rdfs:comment "Official Khasra survey plot identifier associated with a Parcel." .
+
+heuro:Owner a owl:Class ;
+    rdfs:label "Owner" ;
+    rdfs:comment "Recorded landholder associated with a Parcel via Khatauni." .
+
+heuro:Parcel a owl:Class ;
+    rdfs:label "Parcel" ;
+    rdfs:comment "Cadastral land parcel within a Village." .
+
+heuro:RailwayStation a owl:Class ;
+    rdfs:label "RailwayStation" ;
+    rdfs:comment "Railway station or halt (e.g., Daurala DRLA)." ;
+    rdfs:subClassOf heuro:Infrastructure .
+
+heuro:Road a owl:Class ;
+    rdfs:label "Road" ;
+    rdfs:comment "Highway or road segment (e.g., NH-334 / NH-58)." ;
+    rdfs:subClassOf heuro:Infrastructure .
+
+heuro:SatelliteObservation a owl:Class ;
+    rdfs:label "SatelliteObservation" ;
+    rdfs:comment "Earth observation metadata/metrics from NASA AppEEARS or GIBS." .
+
+heuro:State a owl:Class ;
+    rdfs:label "State" ;
+    rdfs:comment "Top-level Indian administrative state (e.g., Uttar Pradesh, code 09)." .
+
+heuro:Tehsil a owl:Class ;
+    rdfs:label "Tehsil" ;
+    rdfs:comment "Sub-district revenue unit within a District (e.g., Sardhana, code 00732)." .
+
+heuro:Village a owl:Class ;
+    rdfs:label "Village" ;
+    rdfs:comment "Revenue village within a Tehsil (e.g., Mataur / मटौर, code 118661)." .
+
+heuro:WaterBody a owl:Class ;
+    rdfs:label "WaterBody" ;
+    rdfs:comment "Canal, distributary, river, or drain." ;
+    rdfs:subClassOf heuro:Infrastructure .
+
+heuro:area_hectares a owl:DatatypeProperty ;
+    rdfs:label "area_hectares" .
+
+heuro:has_climate_observation a owl:ObjectProperty ;
+    rdfs:label "has_climate_observation" .
+
+heuro:has_khasra a owl:ObjectProperty ;
+    rdfs:label "has_khasra" .
+
+heuro:khasra_no a owl:DatatypeProperty ;
+    rdfs:label "khasra_no" .
+
+heuro:latitude a owl:DatatypeProperty ;
+    rdfs:label "latitude" .
+
+heuro:located_in a owl:ObjectProperty ;
+    rdfs:label "located_in" .
+
+heuro:longitude a owl:DatatypeProperty ;
+    rdfs:label "longitude" .
+
+heuro:near a owl:ObjectProperty ;
+    rdfs:label "near" .
+
+heuro:observation_date a owl:DatatypeProperty ;
+    rdfs:label "observation_date" .
+
+heuro:observed_in a owl:ObjectProperty ;
+    rdfs:label "observed_in" .
+
+heuro:owned_by a owl:ObjectProperty ;
+    rdfs:label "owned_by" .
+
+heuro:owner_name a owl:DatatypeProperty ;
+    rdfs:label "owner_name" .
+
+heuro:parcel_id a owl:DatatypeProperty ;
+    rdfs:label "parcel_id" .
+
+heuro:precipitation a owl:DatatypeProperty ;
+    rdfs:label "precipitation" .
+
+heuro:solar_irradiance a owl:DatatypeProperty ;
+    rdfs:label "solar_irradiance" .
+
+heuro:source_url a owl:DatatypeProperty ;
+    rdfs:label "source_url" .
+
+heuro:sourced_from a owl:ObjectProperty ;
+    rdfs:label "sourced_from" .
+
+heuro:temperature a owl:DatatypeProperty ;
+    rdfs:label "temperature" .
+
+heuro:Infrastructure a owl:Class ;
+    rdfs:label "Infrastructure" ;
+    rdfs:comment "Mapped physical infrastructure asset near a Parcel." .
+

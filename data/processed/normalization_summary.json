@@ -1,0 +1,25 @@
+{
+  "normalization_run_id": "e2a6a867-5113-4b54-9e2d-2ce8abb553b6",
+  "timestamp": "2026-12-14T18:08:16.620658+00:00",
+  "stats": {
+    "parcel_stats": {
+      "raw_count": 0,
+      "normalized_count": 1,
+      "duplicates_detected": 0
+    },
+    "owner_count": 0,
+    "infrastructure_stats": {
+      "raw_count": 122,
+      "normalized_count": 89,
+      "rejected_count": 0,
+      "duplicates_detected": 33
+    },
+    "climate_stats": {
+      "raw_count": 31,
+      "normalized_count": 31,
+      "missing_sentinels_converted": 0
+    },
+    "earth_observation_count": 1,
+    "provenance_records": 31
+  }
+}

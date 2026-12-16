@@ -1,0 +1,549 @@
+{
+  "question": "Show the relationship graph for the selected parcel.",
+  "khasra_no": "798",
+  "node_count": 37,
+  "edge_count": 36,
+  "nodes": [
+    {
+      "id": "State:09",
+      "node_type": "State",
+      "label": "Uttar Pradesh",
+      "code": "09"
+    },
+    {
+      "id": "District:138",
+      "node_type": "District",
+      "label": "Meerut",
+      "code": "138"
+    },
+    {
+      "id": "Tehsil:00732",
+      "node_type": "Tehsil",
+      "label": "Sardhana",
+      "code": "00732"
+    },
+    {
+      "id": "Village:118661",
+      "node_type": "Village",
+      "label": "Mataur",
+      "devanagari": "मटौर",
+      "code": "118661"
+    },
+    {
+      "id": "Parcel:118661_798",
+      "node_type": "Parcel",
+      "label": "Parcel 798",
+      "parcel_id": "118661_798",
+      "area_hectares": null,
+      "verification_status": "BLOCKED",
+      "geometry_source_type": "APPROXIMATE_VILLAGE_CENTROID"
+    },
+    {
+      "id": "Khasra:798",
+      "node_type": "Khasra",
+      "label": "Khasra 798",
+      "khasra_no": "798"
+    },
+    {
+      "id": "Infrastructure:OSM_way_713009263",
+      "node_type": "Road",
+      "category": "Infrastructure",
+      "label": "Unnamed trunk_link (way/713009263)",
+      "alt_name": "",
+      "distance_meters": 549.84,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_1470016076",
+      "node_type": "RailwayLine",
+      "category": "Infrastructure",
+      "label": "Eastern Dedicated Freight Corridor",
+      "alt_name": "Eastern DFC",
+      "distance_meters": 903.33,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_node_6173634809",
+      "node_type": "Settlement",
+      "category": "Infrastructure",
+      "label": "Walidpur",
+      "alt_name": "",
+      "distance_meters": 1013.85,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_1470016090",
+      "node_type": "WaterBody",
+      "category": "Infrastructure",
+      "label": "Unnamed drain (way/1470016090)",
+      "alt_name": "",
+      "distance_meters": 1236.94,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_1470016088",
+      "node_type": "WaterBody",
+      "category": "Infrastructure",
+      "label": "Unnamed drain (way/1470016088)",
+      "alt_name": "",
+      "distance_meters": 1246.85,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_1470016089",
+      "node_type": "WaterBody",
+      "category": "Infrastructure",
+      "label": "Unnamed drain (way/1470016089)",
+      "alt_name": "",
+      "distance_meters": 1257.62,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_1285848879",
+      "node_type": "Road",
+      "category": "Infrastructure",
+      "label": "Unnamed trunk_link (way/1285848879)",
+      "alt_name": "",
+      "distance_meters": 1284.53,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_1285849749",
+      "node_type": "Road",
+      "category": "Infrastructure",
+      "label": "Unnamed trunk_link (way/1285849749)",
+      "alt_name": "",
+      "distance_meters": 1291.97,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_1285848877",
+      "node_type": "Road",
+      "category": "Infrastructure",
+      "label": "Unnamed trunk_link (way/1285848877)",
+      "alt_name": "",
+      "distance_meters": 1386.56,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_166502317",
+      "node_type": "RailwayLine",
+      "category": "Infrastructure",
+      "label": "Unnamed rail (way/166502317)",
+      "alt_name": "",
+      "distance_meters": 1463.6,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_1285848878",
+      "node_type": "Road",
+      "category": "Infrastructure",
+      "label": "Unnamed trunk_link (way/1285848878)",
+      "alt_name": "",
+      "distance_meters": 1534.52,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_105776158",
+      "node_type": "Road",
+      "category": "Infrastructure",
+      "label": "Unnamed tertiary (way/105776158)",
+      "alt_name": "",
+      "distance_meters": 1601.03,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_1470016095",
+      "node_type": "WaterBody",
+      "category": "Infrastructure",
+      "label": "Unnamed drain (way/1470016095)",
+      "alt_name": "",
+      "distance_meters": 1657.38,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_1470016093",
+      "node_type": "WaterBody",
+      "category": "Infrastructure",
+      "label": "Unnamed drain (way/1470016093)",
+      "alt_name": "",
+      "distance_meters": 1662.28,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_1470016094",
+      "node_type": "WaterBody",
+      "category": "Infrastructure",
+      "label": "Unnamed drain (way/1470016094)",
+      "alt_name": "",
+      "distance_meters": 1667.75,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_node_6125521634",
+      "node_type": "RailwayStation",
+      "category": "Infrastructure",
+      "label": "Daurala",
+      "alt_name": "",
+      "distance_meters": 1747.36,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_105776156",
+      "node_type": "Road",
+      "category": "Infrastructure",
+      "label": "Unnamed tertiary (way/105776156)",
+      "alt_name": "",
+      "distance_meters": 1752.46,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_105776149",
+      "node_type": "Road",
+      "category": "Infrastructure",
+      "label": "NH-334",
+      "alt_name": "NH-58",
+      "distance_meters": 1890.53,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_way_1337329009",
+      "node_type": "Road",
+      "category": "Infrastructure",
+      "label": "MDR101W",
+      "alt_name": "",
+      "distance_meters": 2040.12,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "Infrastructure:OSM_node_6173634807",
+      "node_type": "Settlement",
+      "category": "Infrastructure",
+      "label": "Unnamed asset (node/6173634807)",
+      "alt_name": "",
+      "distance_meters": 2061.09,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "ClimateObservation:CLIM_118661_798_20261001",
+      "node_type": "ClimateObservation",
+      "label": "2026-10-01",
+      "temp_c": 25.38,
+      "precip_mm": 0.0,
+      "solar_kwh_m2": 19.67,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "ClimateObservation:CLIM_118661_798_20261002",
+      "node_type": "ClimateObservation",
+      "label": "2026-10-02",
+      "temp_c": 25.49,
+      "precip_mm": 0.0,
+      "solar_kwh_m2": 19.52,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "ClimateObservation:CLIM_118661_798_20261003",
+      "node_type": "ClimateObservation",
+      "label": "2026-10-03",
+      "temp_c": 25.79,
+      "precip_mm": 0.0,
+      "solar_kwh_m2": 19.25,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "ClimateObservation:CLIM_118661_798_20261004",
+      "node_type": "ClimateObservation",
+      "label": "2026-10-04",
+      "temp_c": 25.5,
+      "precip_mm": 0.0,
+      "solar_kwh_m2": 19.04,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "ClimateObservation:CLIM_118661_798_20261005",
+      "node_type": "ClimateObservation",
+      "label": "2026-10-05",
+      "temp_c": 25.65,
+      "precip_mm": 0.04,
+      "solar_kwh_m2": 18.61,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "ClimateObservation:CLIM_118661_798_20261006",
+      "node_type": "ClimateObservation",
+      "label": "2026-10-06",
+      "temp_c": 25.6,
+      "precip_mm": 0.19,
+      "solar_kwh_m2": 18.08,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "ClimateObservation:CLIM_118661_798_20261007",
+      "node_type": "ClimateObservation",
+      "label": "2026-10-07",
+      "temp_c": 24.9,
+      "precip_mm": 0.46,
+      "solar_kwh_m2": 17.94,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "ClimateObservation:CLIM_118661_798_20261008",
+      "node_type": "ClimateObservation",
+      "label": "2026-10-08",
+      "temp_c": 24.55,
+      "precip_mm": 0.0,
+      "solar_kwh_m2": 17.72,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "ClimateObservation:CLIM_118661_798_20261009",
+      "node_type": "ClimateObservation",
+      "label": "2026-10-09",
+      "temp_c": 24.72,
+      "precip_mm": 1.62,
+      "solar_kwh_m2": 15.32,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "ClimateObservation:CLIM_118661_798_20261010",
+      "node_type": "ClimateObservation",
+      "label": "2026-10-10",
+      "temp_c": 23.5,
+      "precip_mm": 0.04,
+      "solar_kwh_m2": 16.52,
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "SatelliteObservation:EO_118661_798_20261001_20261031",
+      "node_type": "SatelliteObservation",
+      "label": "EO (BLOCKED)",
+      "verification_status": "BLOCKED",
+      "gibs_tile_reference_url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/MODIS_Terra_CorrectedReflectance_TrueColor/default/2026-10-15/250m/6/24/55.jpg"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "administrative_hierarchy",
+      "target": "State:09",
+      "relationship_type": "located_in"
+    },
+    {
+      "source": "administrative_hierarchy",
+      "target": "District:138",
+      "relationship_type": "located_in"
+    },
+    {
+      "source": "administrative_hierarchy",
+      "target": "Tehsil:00732",
+      "relationship_type": "located_in"
+    },
+    {
+      "source": "administrative_hierarchy",
+      "target": "Village:118661",
+      "relationship_type": "located_in"
+    },
+    {
+      "source": "up_bhulekh",
+      "target": "Khasra:798",
+      "relationship_type": "has_khasra"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_713009263",
+      "relationship_type": "near",
+      "distance_meters": 549.84,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_1470016076",
+      "relationship_type": "near",
+      "distance_meters": 903.33,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_node_6173634809",
+      "relationship_type": "near",
+      "distance_meters": 1013.85,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_1470016090",
+      "relationship_type": "near",
+      "distance_meters": 1236.94,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_1470016088",
+      "relationship_type": "near",
+      "distance_meters": 1246.85,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_1470016089",
+      "relationship_type": "near",
+      "distance_meters": 1257.62,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_1285848879",
+      "relationship_type": "near",
+      "distance_meters": 1284.53,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_1285849749",
+      "relationship_type": "near",
+      "distance_meters": 1291.97,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_1285848877",
+      "relationship_type": "near",
+      "distance_meters": 1386.56,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_166502317",
+      "relationship_type": "near",
+      "distance_meters": 1463.6,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_1285848878",
+      "relationship_type": "near",
+      "distance_meters": 1534.52,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_105776158",
+      "relationship_type": "near",
+      "distance_meters": 1601.03,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_1470016095",
+      "relationship_type": "near",
+      "distance_meters": 1657.38,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_1470016093",
+      "relationship_type": "near",
+      "distance_meters": 1662.28,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_1470016094",
+      "relationship_type": "near",
+      "distance_meters": 1667.75,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_node_6125521634",
+      "relationship_type": "near",
+      "distance_meters": 1747.36,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_105776156",
+      "relationship_type": "near",
+      "distance_meters": 1752.46,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_105776149",
+      "relationship_type": "near",
+      "distance_meters": 1890.53,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_way_1337329009",
+      "relationship_type": "near",
+      "distance_meters": 2040.12,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "osm_overpass",
+      "target": "Infrastructure:OSM_node_6173634807",
+      "relationship_type": "near",
+      "distance_meters": 2061.09,
+      "distance_method": "Haversine WGS84 from approximate Mataur village centroid (parcel polygon unavailable)"
+    },
+    {
+      "source": "nasa_power",
+      "target": "ClimateObservation:CLIM_118661_798_20261001",
+      "relationship_type": "has_climate_observation"
+    },
+    {
+      "source": "nasa_power",
+      "target": "ClimateObservation:CLIM_118661_798_20261002",
+      "relationship_type": "has_climate_observation"
+    },
+    {
+      "source": "nasa_power",
+      "target": "ClimateObservation:CLIM_118661_798_20261003",
+      "relationship_type": "has_climate_observation"
+    },
+    {
+      "source": "nasa_power",
+      "target": "ClimateObservation:CLIM_118661_798_20261004",
+      "relationship_type": "has_climate_observation"
+    },
+    {
+      "source": "nasa_power",
+      "target": "ClimateObservation:CLIM_118661_798_20261005",
+      "relationship_type": "has_climate_observation"
+    },
+    {
+      "source": "nasa_power",
+      "target": "ClimateObservation:CLIM_118661_798_20261006",
+      "relationship_type": "has_climate_observation"
+    },
+    {
+      "source": "nasa_power",
+      "target": "ClimateObservation:CLIM_118661_798_20261007",
+      "relationship_type": "has_climate_observation"
+    },
+    {
+      "source": "nasa_power",
+      "target": "ClimateObservation:CLIM_118661_798_20261008",
+      "relationship_type": "has_climate_observation"
+    },
+    {
+      "source": "nasa_power",
+      "target": "ClimateObservation:CLIM_118661_798_20261009",
+      "relationship_type": "has_climate_observation"
+    },
+    {
+      "source": "nasa_power",
+      "target": "ClimateObservation:CLIM_118661_798_20261010",
+      "relationship_type": "has_climate_observation"
+    },
+    {
+      "source": "nasa_appeears_gibs",
+      "target": "SatelliteObservation:EO_118661_798_20261001_20261031",
+      "relationship_type": "observed_in"
+    }
+  ],
+  "graph_visualization_path": "C:\\Users\\subha\\.gemini\\antigravity\\scratch\\HeuroChallenge\\outputs\\visualizations\\knowledge_graph.png",
+  "machine_readable_graph_path": "C:\\Users\\subha\\.gemini\\antigravity\\scratch\\HeuroChallenge\\outputs\\graphs\\knowledge_graph.json"
+}

@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "source": "https://upbhulekh.gov.in/",
+    "state_code": "09",
+    "district_code": "138",
+    "tehsil_code": "00732",
+    "village_code": "118661",
+    "instructions": "Populate from official UP Bhulekh Khatauni extract and save as data/raw/bhulekh/bhulekh_official_export.json"
+  },
+  "records": [
+    {
+      "khata_number": "",
+      "khasra_number": "798",
+      "owners": [],
+      "area_value": null,
+      "area_unit": "hectare",
+      "land_category": ""
+    }
+  ]
+}

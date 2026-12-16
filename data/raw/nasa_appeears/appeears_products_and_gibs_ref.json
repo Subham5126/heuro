@@ -1,0 +1,64 @@
+{
+  "study_area": {
+    "latitude": 29.137756,
+    "longitude": 77.71622,
+    "start_date": "20261001",
+    "end_date": "20261031"
+  },
+  "appeears_catalog_url": "https://appeears.earthdatacloud.nasa.gov/api/product",
+  "relevant_products": [
+    {
+      "ProductAndVersion": "MCD12Q1.061",
+      "Description": "Land Cover Type",
+      "TemporalExtentStart": "2001-01-01",
+      "TemporalExtentEnd": "Present",
+      "SpatialResolution": "500m"
+    },
+    {
+      "ProductAndVersion": "MOD13Q1.061",
+      "Description": "Vegetation Indices (NDVI & EVI)",
+      "TemporalExtentStart": "2000-02-18",
+      "TemporalExtentEnd": "2026-12-01",
+      "SpatialResolution": "250m"
+    },
+    {
+      "ProductAndVersion": "MYD13Q1.061",
+      "Description": "Vegetation Indices (NDVI & EVI)",
+      "TemporalExtentStart": "2002-07-04",
+      "TemporalExtentEnd": "Present",
+      "SpatialResolution": "250m"
+    },
+    {
+      "ProductAndVersion": "SRTMGL1_NC.003",
+      "Description": "Elevation (DEM)",
+      "TemporalExtentStart": "2000-02-11",
+      "TemporalExtentEnd": "2000-02-21",
+      "SpatialResolution": "30m"
+    },
+    {
+      "ProductAndVersion": "SRTMGL1_NUMNC.003",
+      "Description": "Source (DEM)",
+      "TemporalExtentStart": "2000-02-11",
+      "TemporalExtentEnd": "2000-02-21",
+      "SpatialResolution": "30m"
+    },
+    {
+      "ProductAndVersion": "HLSL30.020",
+      "Description": "Land Surface Reflectance",
+      "TemporalExtentStart": "2013-04-11",
+      "TemporalExtentEnd": "Present",
+      "SpatialResolution": "30m"
+    },
+    {
+      "ProductAndVersion": "HLSL30_VI.020",
+      "Description": "Vegetation Indices",
+      "TemporalExtentStart": "2013-04-11",
+      "TemporalExtentEnd": "Present",
+      "SpatialResolution": "30m"
+    }
+  ],
+  "gibs_capabilities_url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml",
+  "gibs_true_color_tile_reference": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/MODIS_Terra_CorrectedReflectance_TrueColor/default/2026-10-15/250m/6/24/55.jpg",
+  "authenticated_extraction_executed": false,
+  "notes": "Retrieved 193 AppEEARS products (7 relevant). NASA_EARTHDATA_TOKEN not configured; authenticated AppEEARS point/area extraction for parcel-level NDVI/land-cover/elevation was not executed. GIBS imagery reference recorded (not a validated NDVI dataset)."
+}

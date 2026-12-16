@@ -1,0 +1,22 @@
+[
+  {
+    "parcel_id": "118661_798",
+    "village_code": "118661",
+    "khasra_no_original": "798",
+    "khasra_no_normalized": "798",
+    "khata_no": null,
+    "original_area": null,
+    "original_unit": null,
+    "area_hectares": null,
+    "area_sqm": null,
+    "conversion_method": "NONE (area unavailable)",
+    "latitude": 29.137756,
+    "longitude": 77.71622,
+    "geometry_wkt": null,
+    "geometry_source_type": "APPROXIMATE_VILLAGE_CENTROID",
+    "verification_status": "BLOCKED",
+    "source_name": "up_bhulekh",
+    "source_url": "https://upbhulekh.gov.in/",
+    "notes": "UP Bhulekh Khatauni/Khasra lookup requires interactive CAPTCHA/session; official area and ownership are BLOCKED until official export is supplied."
+  }
+]

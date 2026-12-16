@@ -1,0 +1,15 @@
+{
+  "T2M": {
+    "units": "C",
+    "longname": "Temperature at 2 Meters"
+  },
+  "PRECTOTCORR": {
+    "units": "mm/day",
+    "longname": "Precipitation Corrected"
+  },
+  "ALLSKY_SFC_SW_DWN": {
+    "units": "MJ/m^2/day",
+    "longname": "All Sky Surface Shortwave Downward Irradiance"
+  },
+  "fill_value_sentinel": -999.0
+}

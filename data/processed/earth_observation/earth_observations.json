@@ -1,0 +1,24 @@
+[
+  {
+    "eo_id": "EO_118661_798_20261001_20261031",
+    "parcel_id": "118661_798",
+    "observation_period": "20261001 to 20261031",
+    "ndvi_value": null,
+    "land_cover_class": null,
+    "elevation_m": null,
+    "gibs_tile_reference_url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/MODIS_Terra_CorrectedReflectance_TrueColor/default/2026-10-15/250m/6/24/55.jpg",
+    "available_appeears_products": [
+      "MCD12Q1.061",
+      "MOD13Q1.061",
+      "MYD13Q1.061",
+      "SRTMGL1_NC.003",
+      "SRTMGL1_NUMNC.003",
+      "HLSL30.020",
+      "HLSL30_VI.020"
+    ],
+    "source_name": "nasa_appeears_gibs",
+    "source_url": "https://appeears.earthdatacloud.nasa.gov/api/product",
+    "verification_status": "BLOCKED",
+    "notes": "GIBS true-color WMTS tile URL recorded as visual imagery reference only. Parcel-level NDVI, land cover, and elevation require authenticated NASA Earthdata AppEEARS extraction and are NOT fabricated."
+  }
+]

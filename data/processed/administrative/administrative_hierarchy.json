@@ -1,0 +1,27 @@
+{
+  "state": {
+    "state_code": "09",
+    "state_name": "Uttar Pradesh"
+  },
+  "district": {
+    "district_code": "138",
+    "district_name": "Meerut",
+    "state_code": "09"
+  },
+  "tehsil": {
+    "tehsil_code": "00732",
+    "tehsil_name": "Sardhana",
+    "district_code": "138"
+  },
+  "village": {
+    "village_code": "118661",
+    "village_name_canonical": "Mataur",
+    "village_name_original": "Mataur",
+    "village_name_devanagari": "मटौर",
+    "tehsil_code": "00732",
+    "latitude": 29.137756,
+    "longitude": 77.71622,
+    "recorded_area_hectares": 489.94,
+    "recorded_area_sqm": 4899400.0
+  }
+}

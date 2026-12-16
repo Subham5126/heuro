@@ -1,0 +1,2 @@
+parcel_id,village_code,khasra_no_original,khasra_no_normalized,khata_no,original_area,original_unit,area_hectares,area_sqm,conversion_method,latitude,longitude,geometry_wkt,geometry_source_type,verification_status,source_name,source_url,notes
+118661_798,118661,798,798,,,,,,NONE (area unavailable),29.137756,77.71622,,APPROXIMATE_VILLAGE_CENTROID,BLOCKED,up_bhulekh,https://upbhulekh.gov.in/,UP Bhulekh Khatauni/Khasra lookup requires interactive CAPTCHA/session; official area and ownership are BLOCKED until official export is supplied.
